@@ -23,7 +23,7 @@ b.	to help you form teams and to discuss any data/infrastructure queries so work
 2)	Agenda/structure
 a.	To follow in due course
 
-## Met Office Climate Data Challenge – Principles of engagement & IPR
+# Met Office Climate Data Challenge – Principles of engagement & IPR
 
 The Met Office Climate Data Challenge seeks to bring together individuals from different backgrounds to explore how UKCP and other climate data could be used to improve the UK’s resilience in a changing climate. This represents an opportunity to create outputs to be showcased as part of COP26 and to encourage uptake and use of UKCP18 by experts from different fields. A number of “challenges” have been set grouped into three themes: Nature-based Solutions, marine and coastal and developing countries/sustainable development.
 
@@ -44,6 +44,10 @@ Taking ideas forward
 •	The Met Office will present the most relevant outputs at COP26, reflecting the contribution of those individuals who contributed. 
 •	The Met Office may select outputs from the Climate Data Challenge and invite participants to develop these further. 
 •	The appropriate agreements will be put in place should any outputs be taken forward following COP26.
+
+# Equality, Diversity & Inclusion
+
+We would like to provide an inclusive event where everyone involved feels welcomed, represented, included, safe, and that their differences and contributions are recognised and valued.  If you or anyone in your team have any inclusive and/or accessibility requirements, then please let us know and we'll try to help if we can.
 
  
 
