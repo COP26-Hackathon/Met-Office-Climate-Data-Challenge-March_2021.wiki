@@ -18,7 +18,7 @@ You can access climate projections data via the following channels:
 
 You can find information on the data available, their formats and how to access the data at [Guidance on Data Availability, Access and Formats](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance-data-availability-access-and-formats.pdf). Note that each channel requires registration with the UKCP User Interface and the CEDA Archive. Note also that you can access the CEDA Data Archive directly through JASMIN, if you have an account. 
 
-There is a wealth of information from the UK Climate Projections (UKCP) and we suggest perusing the [UKCP website](https://ukclimateprojections.metofffice.gov.uk/) to familiarise yourself to understand the suite of information available and Guidance on Data Availability, Access and Formats when you start using the datasets.
+There is a wealth of information from the UK Climate Projections (UKCP) and we suggest perusing the [UKCP website](https://ukclimateprojections.metofffice.gov.uk/) to familiarise yourself to understand the suite of information available and [Guidance on Data Availability, Access and Formats](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance-data-availability-access-and-formats.pdf) when you start using the datasets.
 
 Dataset Name	Description	Link to CEDA Archive Record
 HadUK-Grid	Observations for the UK up to 2019	HadUK-Grid at 5km   
