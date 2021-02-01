@@ -1,1 +1,1 @@
-![](https://metoffice.sharepoint.com/:i:/r/sites/cop26ext/Internal%20Doc%20Library/Work%20Package%20Documentation/WP2%20Climate%20Data%20Challenge%20Hackathons/Events/UKCRP.JPG?csf=1&web=1&e=dupttB)
+![](https://metoffice.sharepoint.com/:i:/r/sites/cop26ext/Internal%20Doc%20Library/Work%20Package%20Documentation/WP2%20Climate%20Data%20Challenge%20Hackathons/Events/UKCRP.JPG)
