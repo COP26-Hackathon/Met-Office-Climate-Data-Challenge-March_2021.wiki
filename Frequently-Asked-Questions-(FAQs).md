@@ -41,3 +41,6 @@ b.	During the event, we’ll have dedicated slots to ask the experts questions p
 10)	Who owns the IP?
 
 a.	See section on IP and please inform us by email to cop26@metoffice.gov.uk of any pre-existing IP and we will keep a log.  We can also add to this log as we move through the event.
+
+11) What is the maximum number of attendees for this event?
+a. 300
