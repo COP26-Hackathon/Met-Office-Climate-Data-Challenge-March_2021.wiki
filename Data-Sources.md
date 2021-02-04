@@ -37,7 +37,7 @@ In summary, the following information is available:
 # Other data sources
 The following tables include datasets that may be useful for the Hackathon challenges. This list is not exhaustive and will be updated in the runup to the event. 
 
-## Global Environmental Datasets
+## Global Datasets
 | Type of Data | Source | Description |
 | :--- | :--- | :--- |
 | Climate | [Climate Research Unit](https://sites.uea.ac.uk/cru/data) | |
