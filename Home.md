@@ -1,5 +1,7 @@
 # Met Office Climate Data Challenge - 16 & 17 March 2021; 09.00-17.00 with pre-event on 2nd March 2020; 11.00-17.00
 
+_**PLEASE NOTE, THIS SITE IS UNDER CONSTRUCTION - PLEASE KEEP CHECKING BACK IN AS WE INCLUDE MORE DETAIL**_
+
 # Themes
 
 1)	Marine & coastal in partnership with Plymouth Marine Laboratory, National Oceanography Centre, Medin and Ordnance Survey
