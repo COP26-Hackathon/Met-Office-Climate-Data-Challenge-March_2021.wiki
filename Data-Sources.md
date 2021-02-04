@@ -36,3 +36,76 @@ In summary, the following information is available:
 
 # Other data sources
 The following tables include datasets that may be useful for the Hackathon challenges. This list is not exhaustive and will be updated in the runup to the event. 
+
+| Type of Data | Source | Description |
+| :--- | :--- | :--- | :--- | :--- | 
+| Mapping | [OpenStreetMap](http://wiki.openstreetmap.org/wiki/Downloading_data) | |
+| Climate | ESGF CMIP6 | Climate projections data feeding into the latest IPCC 6th Assessment report | |
+| Climate | [HAPPI](https://www.happimip.org/happi_data) | Half a degree Additional warming, Prognosis and Projected Impacts | |
+| Governmental | [Office for National Statistics](https://www.ons.gov.uk) | Wide ranging information for the UK by the Office for National Statistics | |
+
+| Population | [National Population Database](https://data.gov.uk/dataset/72d8bf63-7cc2-48b6-8d97-a85d482bf29c/national-population-database) | Population datasets |
+| Database | [GOV.UK](https://data.gov.uk) | Database of governmental Database|
+| Database | [Amazon Web Service](https://registry.opendata.aws/) | Database of open data available on the Amazon Web Service | 
+| Database | [ArcGIS](https://hub.arcgis.com/search) | Database of geospatial data |
+
+http://geodata.grid.unep.ch/
+
+http://www.naturalearthdata.com/
+
+http://data.un.org/
+
+https://ec.europa.eu/eurostat/data/database
+
+https://www.pangaea.de/
+
+http://data.worldbank.org/developers/climate-data-api
+
+https://sedac.ciesin.columbia.edu/data/sets/browse
+
+https://planetos.com/
+
+https://osdatahub.os.uk/
+
+https://environment.data.gov.uk/apiportal
+
+https://www.bgs.ac.uk/geological-data/datasets/
+
+https://www.sepa.org.uk/environment/environmental-data/
+
+https://www.opendatani.gov.uk/
+
+https://opendatamonitor.eu/frontend/web/index.php
+
+https://www.climdex.org/learn/datasets/
+
+https://cds.climate.copernicus.eu/#!/home
+
+https://eip.ceh.ac.uk/
+
+https://developer.ordnancesurvey.co.uk/
+
+http://www.bodc.ac.uk/
+
+https://www.ices.dk/data/data-portals/Pages/ocean.aspx
+
+https://portal.medin.org.uk/portal/start.php
+
+https://www.marine.ie/Home/site-area/data-services/data-services
+
+https://www.seadatanet.org/Data-Access
+
+https://www.ncei.noaa.gov/products/world-ocean-database
+
+https://www.bas.ac.uk/data/
+
+https://www.metoffice.gov.uk/hadobs/
+
+https://webs.ucm.es/info/cliwoc/index.htm
+
+https://sites.uea.ac.uk/cru/data
+
+https://www.eea.europa.eu/data-and-maps
+
+https://www.bgs.ac.uk/geological-data/opengeoscience/
+
