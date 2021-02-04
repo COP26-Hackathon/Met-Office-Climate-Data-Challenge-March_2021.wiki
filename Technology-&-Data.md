@@ -25,9 +25,9 @@ If you're a application developer and wish to see the UKCP User Interface in act
 You can find information on how to access the UKCP datasets in [Guidance on Data Availability, Access and Formats](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance-data-availability-access-and-formats.pdf). In summary, there a four ways to gain access to the data:
 1. Through UKCP User Interface (for datasets over the UK only) 
 2. Through the CEDA Archive via
- (i) JASMIN. If you're a university or UK Research Council researcher, you can access the datasets directly in JASMIN. 
- (ii) CEDA Catalogue. You can peruse and download datasets through the CEDA Catalogue. 
- (iii) OpenDAP API. Details are in the guidance set out above and also on the [STFC-CEDA web pages](https://help.ceda.ac.uk/article/4442-ceda-opendap-scripted-interactions)
+..1. JASMIN. If you're a university or UK Research Council researcher, you can access the datasets directly in JASMIN. 
+..2. CEDA Catalogue. You can peruse and download datasets through the CEDA Catalogue. 
+..3. OpenDAP API. Details are in the guidance set out above and also on the [STFC-CEDA web pages](https://help.ceda.ac.uk/article/4442-ceda-opendap-scripted-interactions)
 
 In summary, the following information is available:
 
