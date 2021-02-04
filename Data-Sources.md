@@ -1,6 +1,3 @@
-# IT requirements of participants
-Participants will be using their own computer devices and have access to the internet.
-
 # Data security and licencing
 * Participants may use their own datasets or source publicly available datasets. 
 * You can find below are list of datasets relevant to the Hackathon challenges. All of these are open datasets.
@@ -18,7 +15,7 @@ If you're not familiar with netCDF files (see here for details) and/or would pre
 
 If you're familiar with netCDF files and/or wish to learn how to use them, then check out the Jupyter Notebooks which set out examples of how to access and read the data available at the [CEDA Data Archive](https://catalogue.ceda.ac.uk/uuid/c700e47ca45d4c43b213fe879863d589).
 
-If you're a application developer and wish to see the UKCP User Interface in action, you can find the Python code available at this repository.
+If you're a application developer and wish to see the UKCP User Interface in action, you can find the Python code available at this [repository](https://github.com/ukcp-data/ukcp-data-processor).
 
 ## Access to UKCP datasets (including HadUK-GRID)
 You can find information on how to access the UKCP datasets in [Guidance on Data Availability, Access and Formats](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance-data-availability-access-and-formats.pdf). In summary, there a four ways to gain access to the data:
