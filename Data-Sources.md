@@ -38,7 +38,7 @@ In summary, the following information is available:
 The following tables include datasets that may be useful for the Hackathon challenges. This list is not exhaustive and will be updated in the runup to the event. 
 
 | Type of Data | Source | Description |
-| :--- | :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- |
 | Mapping | [OpenStreetMap](http://wiki.openstreetmap.org/wiki/Downloading_data) | |
 | Climate | ESGF CMIP6 | Climate projections data feeding into the latest IPCC 6th Assessment report | |
 | Climate | [HAPPI](https://www.happimip.org/happi_data) | Half a degree Additional warming, Prognosis and Projected Impacts | |
