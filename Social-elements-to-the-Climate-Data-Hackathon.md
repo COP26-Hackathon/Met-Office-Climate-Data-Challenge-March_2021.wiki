@@ -4,7 +4,7 @@
 
 3)	Simon Crane will provide you with a session on Mindfulness.
 
-4)	Kahoot Quiz by Ailsa Barrow - find out how much you know about the Met Office
+4)	Kahoot Quiz by Ailsa Barrow - find out how much you know about Climate Change
 
 5)	Music – Live music and debate from Met Office staff - Matt Palmer/Pete Falloon/Rosie Eades
 
