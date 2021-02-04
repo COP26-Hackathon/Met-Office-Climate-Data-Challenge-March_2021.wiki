@@ -9,7 +9,7 @@ You may wish to choose alternative tools within your teams. We are not providing
 | Purpose | Suggested software/platform |
 | :--- | :--- |
 | Communication | [Slack](https://slack.com/intl/en-gb), [Microsoft Teams](https://www.microsoft.com/en-gb/microsoft-teams/group-chat-software) |
-| Brainstorm idea’s | [Miro](https://miro.com/), [Google Jamboard](https://jamboard.google.com) |
+| Brainstorm ideas | [Miro](https://miro.com/), [Google Jamboard](https://jamboard.google.com) |
 | Share code with simple project planning and basic Web sites | GitHub, BitBucket and GitLab |
 | Code Editing | Visual Studio Code/Google Colaboratory |
 | Other | QGIS/Iris/Panoply/XArray/R interfaces |
