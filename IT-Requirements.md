@@ -1,7 +1,6 @@
-# IT requirements of participants
+# What you need for the Hackathon
 We are assuming that you will be using your own computer devices and have access to the internet.
 
-# Met Office hackathon tools 
 The Met Office will be using [Microsoft Teams](https://www.microsoft.com/en-gb/microsoft-teams/group-chat-software) to run the Hackathon. Code should be uploaded to this GitHub respository.
 
 # Alternative tools
