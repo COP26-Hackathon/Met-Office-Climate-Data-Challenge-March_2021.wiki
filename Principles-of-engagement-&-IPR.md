@@ -1,5 +1,3 @@
-# Met Office Climate Data Challenge – Principles of engagement & IPR
-
 The Met Office Climate Data Challenge seeks to bring together individuals from different backgrounds to explore how UKCP and other climate data could be used to improve the UK’s resilience in a changing climate. This represents an opportunity to create outputs to be showcased as part of COP26 and to encourage uptake and use of UKCP18 by experts from different fields. A number of “challenges” have been set grouped into three themes: Nature-based Solutions, marine and coastal and developing countries/sustainable development.
 
 The purpose of this document is to define the “rules of engagement” to help foster innovation and creativity and to protect the contributions of participants. To achieve this, we wish to define ownership and use of any intellectual property (IP) generated during the process, and the short-term option for the Met Office to take forward ideas to the next stage. 
