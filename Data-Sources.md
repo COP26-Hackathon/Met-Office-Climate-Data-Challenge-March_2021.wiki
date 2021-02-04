@@ -19,7 +19,7 @@ If you're a application developer and wish to see the UKCP User Interface in act
 
 ## Access to UKCP datasets (including HadUK-GRID)
 You can find information on how to access the UKCP datasets in [Guidance on Data Availability, Access and Formats](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance-data-availability-access-and-formats.pdf). In summary, there a four ways to gain access to the data:
-1. Through UKCP User Interface (for datasets over the UK only). You will need to register with the UKCP User Interface (click "Sign Up")
+1. Through [UKCP User Interface](https://ukclimateprojections-ui.metoffice.gov.uk) (for datasets over the UK only). You will need to register with the UKCP User Interface (click "Sign Up")
 2. Through the CEDA Archive via
    1. JASMIN. If you're a university or UK Research Council researcher, you can access the datasets directly in JASMIN. You will need an account or [register for one](https://help.jasmin.ac.uk/article/4435-get-a-jasmin-account).
    2. CEDA Catalogue. You can peruse and download datasets through the [CEDA Catalogue](https://catalogue.ceda.ac.uk). 
