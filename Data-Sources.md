@@ -48,19 +48,15 @@ The following tables include datasets that may be useful for the Hackathon chall
 | Climate | [PANGAEA](https://www.pangaea.de) | |
 | Environment | [UNEP](http://geodata.grid.unep.ch) | Environmental data explorer |
 | Environment | [British Antarctic Survey](https://www.bas.ac.uk/data/) | |
+| Geospatial| [ArcGIS](https://hub.arcgis.com/search) | Database of geospatial data |
 | Geospatial | [CIESIN](https://sedac.ciesin.columbia.edu/data/sets/browse) | |
 | Geospatial | [Natural Earth Data](http://www.naturalearthdata.com) | |
 | Geospatial| [OpenStreetMap](http://wiki.openstreetmap.org/wiki/Downloading_data) | |
-| Governmental | [United Nations](http://data.un.org/) | |
-| Governmental | [World Bank](http://data.worldbank.org/developers/climate-data-api) | | 
+| Government | [United Nations](http://data.un.org/) | |
+| Government | [World Bank](http://data.worldbank.org/developers/climate-data-api) | | 
 | Marine | [ICES](https://ecosystemdata.ices.dk/) | Oceanographic and ecosystem datasets |
 | Marine | [World Ocean Database](https://www.ncei.noaa.gov/products/world-ocean-database) | Subsurface ocean profile data by National Centers for Environmental Information |
 | Marine | [Cliwoc](https://webs.ucm.es/info/cliwoc/index.htm) | Climatological database for the world's oceans |
-
-## Global Geospatial Datasets (Multiple Data Types)
-| Type of Data | Source | Description |
-| :--- | :--- | :--- |
-| Geospatial| [ArcGIS](https://hub.arcgis.com/search) | Database of geospatial data |
 
 ## European Geospatial Datasets (Multiple Data Types)
 | Type of Data | Source | Description |
@@ -89,6 +85,6 @@ The following tables include datasets that may be useful for the Hackathon chall
 ## Other large databases
 | Type of Data | Source | Description |
 | :--- | :--- | :--- |
-| Database | [Amazon Web Service](https://registry.opendata.aws/) | Database of open data available on the Amazon Web Service | 
+| General | [Amazon Web Service](https://registry.opendata.aws/) | Database of open data available on the Amazon Web Service | 
 | | https://planetos.com/ | |
-| Database | [OpenDataMonitor](https://opendatamonitor.eu/frontend/web/index.php) | |
+| General | [OpenDataMonitor](https://opendatamonitor.eu/frontend/web/index.php) | |
