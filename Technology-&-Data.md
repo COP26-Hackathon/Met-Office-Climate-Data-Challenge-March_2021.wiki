@@ -24,18 +24,18 @@ If you're a application developer and wish to see the UKCP User Interface in act
 You can find information on how to access the UKCP datasets in [Guidance on Data Availability, Access and Formats](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance-data-availability-access-and-formats.pdf). In summary, there a four ways to gain access to the data:
 1. Through UKCP User Interface (for datasets over the UK only) 
 2. Through the CEDA Archive via
-..1. JASMIN. If you're a university or UK Research Council researcher, you can access the datasets directly in JASMIN. 
-..2. CEDA Catalogue. You can peruse and download datasets through the CEDA Catalogue. 
-..3. OpenDAP API. Details are in the guidance set out above and also on the [STFC-CEDA web pages](https://help.ceda.ac.uk/article/4442-ceda-opendap-scripted-interactions)
+   1. JASMIN. If you're a university or UK Research Council researcher, you can access the datasets directly in JASMIN. 
+   2. CEDA Catalogue. You can peruse and download datasets through the CEDA Catalogue. 
+   3. OpenDAP API. Details are in the guidance set out above and also on the [STFC-CEDA web pages](https://help.ceda.ac.uk/article/4442-ceda-opendap-scripted-interactions)
 
 In summary, the following information is available:
 
 | Dataset Name |Description | Link to CEDA Archive Record |
 | :--- | :--- | :--- |
-| HadUK-Grid |Observations for the UK up to 2019 |HadUK-Grid at 5km |
-| UKCP Probabilistic Projections | Climate projections for the UK | Probabilistic Projections at 25km |
-| UKCP Global, Regional, Local and Derived | Climate model output from Met Office Hadley Centre climate models as well as data from other international climate modelling centres | UKCP Global (60km), UKCP Regional (12km), UKCP Local (2.2km), Derived Projections |
-| UKCP Marine Projections | Sea level rise and storm surge projections around the UK coast for the 21st Century | Link to time-mean sea level projections |
+| HadUK-Grid |Observations for the UK up to 2019 | [HadUK-Grid at 5km](https://catalogue.ceda.ac.uk/uuid/2fd7c824e7e549809c1bc6a128ad74db) |
+| UKCP Probabilistic Projections | Climate projections for the UK | [Probabilistic Projections at 25km](https://catalogue.ceda.ac.uk/uuid/9842e395f2d04f48a177c3550756bf98?search_url=%2F%253Fq%253Dukcp18%26sort_by%253Drelevance%26results_per_page%253D20) |
+| UKCP Global, Regional, Local and Derived | Climate model output from Met Office Hadley Centre climate models as well as data from other international climate modelling centres | [UKCP Global (60km)](https://catalogue.ceda.ac.uk/uuid/f1a2fc3c120f400396a92f5de84d596a?search_url=%2F%253Fq%253Dukcp18%26sort_by%253Drelevance%26results_per_page%253D20), [UKCP Regional (12km)](https://catalogue.ceda.ac.uk/uuid/45b332cd72c14fb3beddb4bf05077c97), [UKCP Local (2.2km)](https://catalogue.ceda.ac.uk/uuid/ad2ac0ddd3f34210b0d6e19bfc335539), [Derived Projections](https://catalogue.ceda.ac.uk/uuid/1fcdc2b6eeaa4b7baa44a4126283ad6e) |
+| UKCP Marine Projections | Sea level rise and storm surge projections around the UK coast for the 21st Century | [Time-mean sea level projections](https://catalogue.ceda.ac.uk/uuid/72407f08415c4b868c85b934033691b3?search_url=%2F%253Fq%253Dukcp18%26sort_by%253Drelevance%26results_per_page%253D20) |
 
 # Other data sources
 The following tables include datasets that may be useful for the Hackathon challenges. This list is not exhaustive and will be updated in the runup to the event. 
