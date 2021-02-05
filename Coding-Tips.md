@@ -25,8 +25,8 @@ Come back to this page for tips on how to set up your coding environment, read c
 * **Check the units** Check that you have interpreted the units correctly. For example, precipitation, evaporation, soil moisture can have units of mm/day, mm/month or kg/m<sup>2</sup>/s.
 
 ### Data analysis
-**Models contain biases**, i.e. when comparing climate model data with observations, there are often systematic differences. This can affect how you use climate model for applications. Please refer to the [UKCP Guidance on Bias Correction].(https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance---how-to-bias-correct.pdf)
-**Some variables are not normally distributed** such as precipitation and evaporation (although their anomalies/changes compared to a baseline are). This means that you can't use statisical analysis such as Student T-Test without some processing of the data, e.g. transforming the data.
+* **Models contain biases**, i.e. when comparing climate model data with observations, there are often systematic differences. This can affect how you use climate model for applications. Please refer to the [UKCP Guidance on Bias Correction](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance---how-to-bias-correct.pdf)
+* **Some variables are not normally distributed** such as precipitation and evaporation (although their anomalies/changes compared to a baseline are). This means that you can't use statisical analysis such as Student T-Test without some processing of the data, e.g. transforming the data.
 
 ## Jupyter notebook examples
 ### Python examples
