@@ -1,13 +1,13 @@
 # Contents
 - [Data security and licencing](#data-security-and-licencing)
-- [Climate Data (UK Climate Projections)](#climate-data--uk-climate-projections-)
-  * [UK Observations](#uk-observations)
-  * [UK Climate Projections](#uk-climate-projections)
+- [Climate data (UK Climate Projections)](#climate-data--uk-climate-projections-)
+  * [UK observations](#uk-observations)
+  * [UK climate projections](#uk-climate-projections)
   * [Access to UKCP datasets (including HadUK-GRID)](#access-to-ukcp-datasets--including-haduk-grid-)
 - [Other data sources](#other-data-sources)
-  * [Global Datasets](#global-datasets)
-  * [European Geospatial Datasets (Multiple Data Types)](#european-geospatial-datasets--multiple-data-types-)
-  * [UK and Republic of Ireland Datasets](#uk-and-republic-of-ireland-datasets)
+  * [Global datasets](#global-datasets)
+  * [European datasets](#european-datasets)
+  * [UK and Republic of Ireland datasets](#uk-and-republic-of-ireland-datasets)
   * [Other large databases](#other-large-databases)
 
 # Data security and licencing
@@ -19,10 +19,10 @@
 # Climate Data (UK Climate Projections)
 **Using climate data can be daunting at first and so we recommend familiarising yourself with the data formats before embarking on application development. The [UKCP website](https://ukclimateprojections.metofffice.gov.uk/) provides an overview of what is available and the [Guidance on Data Availability, Access and Formats](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance-data-availability-access-and-formats.pdf) should provide you with the information required to handle the datasets.**
 
-## UK Observations
+## UK observations
 You can access Met Office observed raw data via the [CEDA Data Archive](https://catalogue.ceda.ac.uk/uuid/4dc8450d889a491ebb20e724debe2dfb). Details of these datasets, called HadUK-Grid can be found on the [Met Office web pages](https://www.metoffice.gov.uk/research/climate/maps-and-data/data/haduk-grid/haduk-grid)
 
-## UK Climate Projections
+## UK climate projections
 If you're not familiar with netCDF files (see here for details) and/or would prefer to use text or comma-separated-value files, you should head to the [UKCP User Interface](https://ukclimateprojections-ui.metoffice.gov.uk/ui/home).
 
 If you're familiar with netCDF files and/or wish to learn how to use them, then check out the Jupyter Notebooks which set out examples of how to access and read the data available at the [CEDA Data Archive](https://catalogue.ceda.ac.uk/uuid/c700e47ca45d4c43b213fe879863d589).
@@ -49,7 +49,7 @@ In summary, the following information is available:
 # Other data sources
 The following tables include datasets that may be useful for the Hackathon challenges. This list is not exhaustive and will be updated in the runup to the event. 
 
-## Global Datasets
+## Global datasets
 | Type of Data | Source | Description |
 | :--- | :--- | :--- |
 | Climate | [Climate Research Unit](https://sites.uea.ac.uk/cru/data) | |
@@ -70,14 +70,14 @@ The following tables include datasets that may be useful for the Hackathon chall
 | Marine | [World Ocean Database](https://www.ncei.noaa.gov/products/world-ocean-database) | Subsurface ocean profile data by National Centers for Environmental Information |
 | Marine | [Cliwoc](https://webs.ucm.es/info/cliwoc/index.htm) | Climatological database for the world's oceans |
 
-## European Geospatial Datasets (Multiple Data Types)
+## European datasets (Multiple Data Types)
 | Type of Data | Source | Description |
 | :--- | :--- | :--- |
 | Climate | [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/#!/home) | |
 | Government | [European Environment Agency](https://www.eea.europa.eu/data-and-maps) | |
 | Government | [EUROSTAT](https://ec.europa.eu/eurostat/data/database) | |
 
-## UK and Republic of Ireland Datasets
+## UK and Republic of Ireland datasets
 | Type of Data | Source | Description |
 | :--- | :--- | :--- |
 | Geospatial | [Ordnance Survey](https://osdatahub.os.uk) | Mapping data for the UK and [API](https://developer.ordnancesurvey.co.uk/)|
