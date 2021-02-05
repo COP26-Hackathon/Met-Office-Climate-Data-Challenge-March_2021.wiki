@@ -22,7 +22,7 @@ Come back to this page for tips on how to set up your coding environment, read c
 * **Variables may be defined differently** Observational data is usually measuring something slightly different to the climate model output, e.g. surface temperature in observations are at 2m and the climate model output usually 1.5m.
 * **Annual means start in December** Annual mean values for the UK Climate Projections are calculated December to December.
 * **Meteorological season definitions** The seasons are winter (Dec-Jan-Feb), spring (March-April-May), summer (June-July-August), autumn (September, October, November)
-* **Check the units** Check that you have interpreted the units correctly. For example, precipitation, evaporation, soil moisture can have units of mm/day, mm/month or kg/m2/s.
+* **Check the units** Check that you have interpreted the units correctly. For example, precipitation, evaporation, soil moisture can have units of mm/day, mm/month or kg/m<sup>2</sup>/s.
 
 ### Data analysis
 **Models contain biases**, i.e. when comparing climate model data with observations, there are often systematic differences. This can affect how you use climate model for applications. Please refer to the [UKCP Guidance on Bias Correction].(https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance---how-to-bias-correct.pdf)
