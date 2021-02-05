@@ -1,3 +1,15 @@
+# Contents
+- [Data security and licencing](#data-security-and-licencing)
+- [Climate Data (UK Climate Projections)](#climate-data--uk-climate-projections-)
+  * [UK Observations](#uk-observations)
+  * [UK Climate Projections](#uk-climate-projections)
+  * [Access to UKCP datasets (including HadUK-GRID)](#access-to-ukcp-datasets--including-haduk-grid-)
+- [Other data sources](#other-data-sources)
+  * [Global Datasets](#global-datasets)
+  * [European Geospatial Datasets (Multiple Data Types)](#european-geospatial-datasets--multiple-data-types-)
+  * [UK and Republic of Ireland Datasets](#uk-and-republic-of-ireland-datasets)
+  * [Other large databases](#other-large-databases)
+
 # Data security and licencing
 * Participants may use their own datasets or source publicly available datasets. 
 * You can find below are list of datasets relevant to the Hackathon challenges. All of these are open datasets.
