@@ -7,6 +7,7 @@ Come back to this page for tips on how to set up your coding environment, read c
 ## Dealing with climate data (from FF/JP)
 
 ### "Gotchas" - common issues with climate model data
+* Model contain biases, i.e. when comparing climate model data with observations, there are often systematic differences. This can affect how you use climate model for applications. Please refer to the [UKCP Guidance on Bias Correction](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance---how-to-bias-correct.pdf)
 * Observational data is usually measuring something slightly different to the climate model output, e.g. surface temperature in observations are at 2m and the climate model output usually 1.5m.
 * calendars affecting daily output
    * Met Office climate models: 360 day, CMIP5 have different calendars
