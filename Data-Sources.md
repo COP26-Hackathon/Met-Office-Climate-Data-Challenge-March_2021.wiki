@@ -16,7 +16,7 @@
 * Outputs from the event will be published and available to the public. 
 * To qualify for prizes, Hackathon outputs need to be available to the public.
 
-# Climate Data (UK Climate Projections)
+# Climate data (UK Climate Projections)
 **Using climate data can be daunting at first and so we recommend familiarising yourself with the data formats before embarking on application development. The [UKCP website](https://ukclimateprojections.metofffice.gov.uk/) provides an overview of what is available and the [Guidance on Data Availability, Access and Formats](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance-data-availability-access-and-formats.pdf) should provide you with the information required to handle the datasets.**
 
 ## UK observations
