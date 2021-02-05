@@ -25,7 +25,7 @@ You can access Met Office observed raw data via the [CEDA Data Archive](https://
 ## UK climate projections
 If you're not familiar with netCDF files (see here for details) and/or would prefer to use text or comma-separated-value files, you should head to the [UKCP User Interface](https://ukclimateprojections-ui.metoffice.gov.uk/ui/home).
 
-If you're familiar with netCDF files and/or wish to learn how to use them, then check out the Jupyter Notebooks which set out examples of how to access and read the data available at the [CEDA Data Archive](https://catalogue.ceda.ac.uk/uuid/c700e47ca45d4c43b213fe879863d589).
+If you're familiar with netCDF files and/or wish to learn how to use them, then check out the [Jupyter Notebooks](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/wiki/Coding-Tips) which set out examples of how to access and read the data available at the [CEDA Data Archive](https://catalogue.ceda.ac.uk/uuid/c700e47ca45d4c43b213fe879863d589).
 
 If you're a application developer and wish to see the UKCP User Interface in action, you can find the Python code available at this [repository](https://github.com/ukcp-data/ukcp-data-processor).
 
