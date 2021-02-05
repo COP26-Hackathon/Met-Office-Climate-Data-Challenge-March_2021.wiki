@@ -13,7 +13,7 @@ Come back to this page for tips on how to set up your coding environment, read c
 
 # Dealing with climate data
 
-## "Gotchas" - common issues with climate model data
+## "Gotchas" - common issues with using climate model data
 ### Data formats
 * **A year may have only 360 days** Climate models can use different calendars (or number of days per year). For example, the Met Office Hadley Centre models used in the UK Climate Projections are based on a 360-day year. Other models use a 365 day year without leap years. Python Iris/xarray packages are able to translate calendar units (e.g. hours since 01/01/1970) but other software unable to translate this e.g. R's netcdf4 library. (Link to text file for date translation)
 * **Longitudinal ranges** Some netCDF files cover 0 < longitude < 360° while others -180° < longitude < 180°.
