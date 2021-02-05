@@ -27,7 +27,7 @@ a.	To follow in due course
 
 # Equality, Diversity & Inclusion
 
-We would like to provide an inclusive event where everyone involved feels welcomed, represented, included, safe, and that their differences and contributions are recognised and valued.  If you or anyone in your team have any inclusive and/or accessibility requirements, then please let us know and we'll try to help if we can.
+Our aim is to run an inclusive event where everyone involved feels welcomed, represented, included, safe, and that their differences and contributions are recognised and valued.  If you or anyone in your team have any accessibility requirements, then please let us know and we'll try to help if we can.
 
  
 
