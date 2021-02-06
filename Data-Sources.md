@@ -23,7 +23,7 @@
 You can access Met Office observed raw data via the [CEDA Data Archive](https://catalogue.ceda.ac.uk/uuid/4dc8450d889a491ebb20e724debe2dfb). Details of these datasets, called HadUK-Grid can be found on the [Met Office web pages](https://www.metoffice.gov.uk/research/climate/maps-and-data/data/haduk-grid/haduk-grid)
 
 ## UK climate projections
-If you're not familiar with netCDF files (see here for details) and/or would prefer to use text or comma-separated-value files, you should head to the [UKCP User Interface](https://ukclimateprojections-ui.metoffice.gov.uk/ui/home).
+If you're not familiar with netCDF files (see here for details) and/or would prefer to use text or comma-separated-value files, you should head to the [UKCP User Interface](https://ukclimateprojections-ui.metoffice.gov.uk/ui/home). You can also find summary information  in [this spreadsheet](https://www.metoffice.gov.uk/pub/data/weather/uk/ukcp18/science-reports/UKCP18-Key-results.xlsx) for the UKCP Probabilistic Projections at the UKCP web pages.
 
 If you're familiar with netCDF files and/or wish to learn how to use them, then check out the [Jupyter Notebooks](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/wiki/Coding-Tips) which set out examples of how to access and read the data available at the [CEDA Data Archive](https://catalogue.ceda.ac.uk/uuid/c700e47ca45d4c43b213fe879863d589).
 
