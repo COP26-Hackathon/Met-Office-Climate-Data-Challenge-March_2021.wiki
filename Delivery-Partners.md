@@ -18,5 +18,5 @@
 
 ![PML]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/PML.png)
 
-![Huton Institute]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/hutton institute.png)
+![Hutton Institute]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/hutton institute.png)
 
