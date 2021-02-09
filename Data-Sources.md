@@ -94,6 +94,7 @@ The following tables include datasets that may be useful for the Hackathon chall
 | Environment | [CEH UK Environmental Information Platform](https://eip.ceh.ac.uk/) | |
 | Environment | [Defra Data Services Platform](https://environment.data.gov.uk) | Database of environmental data by Defra and [API](https://environment.data.gov.uk/apiportal)|
 | Environment | [MEDIN](https://portal.medin.org.uk/portal/start.php) | Marine data across UK organisations |
+| Marine | [Cefas Data Hub](http://data.cefas.co.uk/) | Centre for Environment Fisheries and Aquaculture Science data hub |
 | Marine | [Marine Data Centre, Ireland](https://www.marine.ie/Home/site-area/data-services/data-services) | Datasets from the Marine Institute |
 | Marine| [SeaDataNet](https://www.seadatanet.org/Data-Access) | Data from more than 110 national oceanographic data centres and marine data centres from 35 countries riparian to all European seas |
 | Population | [National Population Database](https://data.gov.uk/dataset/72d8bf63-7cc2-48b6-8d97-a85d482bf29c/national-population-database) | Population datasets |
