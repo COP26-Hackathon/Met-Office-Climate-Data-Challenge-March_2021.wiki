@@ -1,7 +1,7 @@
 ![BioSS]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/BioSS.png)
 
-![UK Climate Resilience]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/UKCR.pn)
+![UK Climate Resilience]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/UKCR.jpeg)
 
-![NOC]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/NOC.png)
+![NOC]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/NOC.jpeg)
 
 !
