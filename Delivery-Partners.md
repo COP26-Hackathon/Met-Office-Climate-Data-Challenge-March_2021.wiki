@@ -8,4 +8,4 @@
 
 ![UKGBC]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/UKGBC.png)
 
-![CDP]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/CDP.png)
+![CDP]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/CDP.jpeg)
