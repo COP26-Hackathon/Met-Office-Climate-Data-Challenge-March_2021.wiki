@@ -4,7 +4,7 @@ To continue to develop new approaches, the Met Office has invited the Me
 
 With a theme around Monitoring how farming practice in UK post Brexit feeds into future subsidies and developing climate narratives for Africa and putting possible futures in the context of current weather and to take place in April 2021.  
 
-# UCL  
+# University College London  
 
 Themed around Extreme events and taking place in April/May 2021. 
 
