@@ -1,7 +1,7 @@
 # What are the UK Climate Projections? An Overview.
 The UK Climate Projections (UKCP) provides the most up-to-date assessment of how the UK climate may change in the future. UKCP is a climate analysis tool that forms part of the Met Office Hadley Centre Climate Programme. The Department of Business, Energy and Industrial Strategy (BEIS) and the Department for Environment, Food and Rural Affairs (Defra) support the UKCP.
 
-Watch the following for a quick introduction to UKCP published during the launch of UKCP in November 2018.
+Watch the following for a quick introduction to UKCP published during its launch in November 2018.
 
 | <a href="https://twitter.com/i/status/1067048526268547072"><img src="https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/Wiki/assets/uk_climate_projections_2018.JPG" align="left" width="280"></a>|
 | --- |
