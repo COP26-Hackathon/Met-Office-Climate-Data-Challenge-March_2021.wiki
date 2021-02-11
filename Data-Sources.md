@@ -34,9 +34,10 @@ If you're a application developer and wish to see the UKCP User Interface in act
 You can find information on how to access the UKCP datasets in [Guidance on Data Availability, Access and Formats](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance-data-availability-access-and-formats.pdf). In summary, there a four ways to gain access to the data and require registration:
 1. Through [UKCP User Interface](https://ukclimateprojections-ui.metoffice.gov.uk) (for datasets over the UK only). You will need to register with the UKCP User Interface (click "Sign Up")
 2. Through the CEDA Archive via
-   1. JASMIN. If you're a university or UK Research Council researcher, you can access the datasets directly in JASMIN. You will need an account or [register for one](https://help.jasmin.ac.uk/article/4435-get-a-jasmin-account).
-   2. CEDA Catalogue. You can peruse and download datasets through the [CEDA Catalogue](https://catalogue.ceda.ac.uk). 
-   3. OpenDAP API. Details are in the guidance set out above and also on the [STFC-CEDA web pages](https://help.ceda.ac.uk/article/4442-ceda-opendap-scripted-interactions)
+   1. **JASMIN**. If you're a university or UK Research Council researcher, you can access the datasets directly in JASMIN. You will need an account or [register for one](https://help.jasmin.ac.uk/article/4435-get-a-jasmin-account).
+   2. **CEDA Catalogue**. You can peruse and download datasets through the [CEDA Catalogue](https://catalogue.ceda.ac.uk) via direct download from the web page.
+   3. **FTP**. You can find datasets at ftp://ftp.ceda.ac.uk/ (see [CEDA help pages](https://help.ceda.ac.uk/article/280-ftp) for details).
+   4. **OpenDAP API**. Details are on the [STFC-CEDA web pages](https://help.ceda.ac.uk/article/4442-ceda-opendap-scripted-interactions).
 
 In summary, the following information is available:
 
