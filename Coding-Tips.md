@@ -8,6 +8,9 @@ Come back to this page for tips on how to set up your coding environment, read c
    * [Jupyter notebook examples](#jupyter-notebook-examples)
 
 # Setting up GitHub
+* [Getting started with GitHub](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github)
+* [GitHub Training Manual](https://githubtraining.github.io/training-manual/#/01_getting_ready_for_class)
+* [GitHub Guides (Walk-throughs of GitHub functionality)](https://guides.github.com/) 
 
 # Setting up your code environment
 
