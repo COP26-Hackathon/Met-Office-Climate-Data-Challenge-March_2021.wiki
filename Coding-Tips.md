@@ -13,6 +13,18 @@ Come back to this page for tips on how to set up your coding environment, read c
 * [GitHub Guides (Walk-throughs of GitHub functionality)](https://guides.github.com/) 
 
 # Setting up your code environment
+Depending on which challenge you are tackling, you may different specialised tools, but there is a core set of tools for dealing with Meteorological data that is likely to be needed by all groups. The easiest way to install these is through [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html). The [Met Office Data Science Community of Practice](https://github.com/MetOffice/data_science_cop) has a [conda requirements file ](https://github.com/MetOffice/data_science_cop/blob/master/requirements.yml )that contains the most commonly needed files, so setting upo this environment on your platform is the easiest way to get started. 
+
+To use the file to setup the environment, run the following command:
+
+`conda env setup --file requirements.yml`
+
+### Platforms
+Depending on what you may be familiar with, there are different platforms on which you can set up this coding environment, including:
+* windows/linux/mac desktop/laptop/VM - Install conda and the enviroment in the standard way described above.
+* JASMIN (accesible to those from academic/research instituitions - See [Getting started](https://help.jasmin.ac.uk/article/189-get-started-with-jasmin) guide.
+* Cloud: AWS Sagemaker - [Getting Started](https://docs.aws.amazon.com/sagemaker/latest/dg/gs.html)
+* Cloud: Azure ML - [Getting Started](https://techcommunity.microsoft.com/t5/itops-talk-blog/step-by-step-getting-started-with-azure-machine-learning/ba-p/331327)
 
 # Dealing with climate data
 
