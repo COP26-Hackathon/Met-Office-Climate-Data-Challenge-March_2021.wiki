@@ -19,7 +19,7 @@
 
 ![Hutton Institute]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/Hutton%20Institute.jpg)
 
-![Medin]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/Medin.png)
+![MEDIN]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/MEDIN.JPG)
 
 ![UK Climate Resilience]( https://raw.githubusercontent.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/main/Wiki/assets/UKCRP.JPG)
 
