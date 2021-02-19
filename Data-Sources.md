@@ -4,6 +4,7 @@
   * [UK observations](#uk-observations)
   * [UK climate projections](#uk-climate-projections)
   * [Access to UKCP datasets (including HadUK-GRID)](#access-to-ukcp-datasets--including-haduk-grid-)
+- [Ocean CO2 concentration and acidification](#ocean-co2-concentration-and-acidification)
 - [Sharing your data](#sharing-your-data)
 - [Other data sources](#other-data-sources)
   * [Global datasets](#global-datasets)
@@ -47,6 +48,14 @@ In summary, the following information is available:
 | UKCP Probabilistic Projections | Climate projections for the UK | [Probabilistic Projections at 25km](https://catalogue.ceda.ac.uk/uuid/9842e395f2d04f48a177c3550756bf98?search_url=%2F%253Fq%253Dukcp18%26sort_by%253Drelevance%26results_per_page%253D20) |
 | UKCP Global, Regional, Local and Derived | Climate model output from Met Office Hadley Centre climate models as well as data from other international climate modelling centres | [UKCP Global (60km)](https://catalogue.ceda.ac.uk/uuid/f1a2fc3c120f400396a92f5de84d596a?search_url=%2F%253Fq%253Dukcp18%26sort_by%253Drelevance%26results_per_page%253D20), [UKCP Regional (12km)](https://catalogue.ceda.ac.uk/uuid/45b332cd72c14fb3beddb4bf05077c97), [UKCP Local (2.2km)](https://catalogue.ceda.ac.uk/uuid/ad2ac0ddd3f34210b0d6e19bfc335539), [Derived Projections](https://catalogue.ceda.ac.uk/uuid/1fcdc2b6eeaa4b7baa44a4126283ad6e) |
 | UKCP Marine Projections | Sea level rise and storm surge projections around the UK coast for the 21st Century | [Time-mean sea level projections](https://catalogue.ceda.ac.uk/uuid/72407f08415c4b868c85b934033691b3?search_url=%2F%253Fq%253Dukcp18%26sort_by%253Drelevance%26results_per_page%253D20) |
+
+# Ocean CO2 concentration and acidification
+You can find information on the datasets provided by the Plymouth Marine Laboratory to help with this challenge at this [location](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/tree/main/Wiki/assets/PML). The datasets are stored on Dropbox (links provided in the README.md documents) and are provided in CSV and netCDF formats. They include:
+* [AMT](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/tree/main/Wiki/assets/PML/AMT) Surface sea-water (sw) pH and fCO2 from multiple transects of the Atlantic Meridional Transect.
+* [GLODAP](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/tree/main/Wiki/assets/PML/GLODAP) Global, multidecadal research ship transects of pH and pCO2
+* [UK Shelf](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/tree/main/Wiki/assets/PML/UK%20Shelf) Surface sea-water (sw) pH and fCO2 from multiple research cruise expeditions in the Celtic Sea in 2015
+* [WCO](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/tree/main/Wiki/assets/PML/WCO) Surface pH and pCO2 from the Western Channel Observatory
+Further details provided at the above links.
 
 # Sharing your data
 If you would like to share your data in the hackathon, provide us with the details (location, description, access information) and we'll add them to this page.
