@@ -45,12 +45,10 @@ Depending on what you may be familiar with, there are different platforms on whi
 
 ## Jupyter notebook examples
 ### Python examples
-1. Downloading a dataset from STFC-CEDA using Python via OpenDAP, FTP
-2. Reading UKCP Regional Climate Model data and combining across model ensemble
-3. Reading UKCP Probabilistic Projections
-4. Reading UKCP Marine
-3. Sub-selecting datasets (by time, location, variable)
-4. Cube statistics: calculating a mean, maximum, minimum and anomaly
-5. Point to Iris help pages (see gallery)
+* [Example 1](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/notebooks/example_1_ukcp_with_iris.ipynb): Reading, analysing and plotting UK Climate Projections data using Python package [Iris](https://scitools-iris.readthedocs.io/en/stable).
+* [Example 2](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/notebooks/example_2_ukcp_with_xarray.ipynb): Reading, analysing and plotting UK Climate Projections data using Python package [xarray](http://xarray.pydata.org/en/stable).
+* [Example 3](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/notebooks/example_3_downloading_uk_climate_projections_data.ipynb): Different ways to download UK Climate Projections datasets.
+* Example 4: A demonstration of the Python package [xclim](https://xclim.readthedocs.io/en/stable) which provides over indices related to mean, minimum and maximum daily temperature, daily precipitation etc..
 
 ### R Examples
+TBC
