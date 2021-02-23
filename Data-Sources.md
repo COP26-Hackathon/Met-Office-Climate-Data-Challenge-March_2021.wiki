@@ -68,7 +68,7 @@ The following tables include datasets that may be useful for the Hackathon chall
 | :--- | :--- | :--- |
 | Climate | [Climate Research Unit](https://sites.uea.ac.uk/cru/data) | |
 | Climate | [CLIMDEX](https://www.climdex.org/learn/datasets/) | Climate extremes indices |
-| Climate | ESGF CMIP6 | Climate projections data feeding into the latest IPCC 6th Assessment report |
+| Climate | [ESGF CMIP6](https://esgf-index1.ceda.ac.uk/projects/cmip6-ceda) | Climate projections data feeding into the latest IPCC 6th Assessment report |
 | Climate | [Met Office](https://www.metoffice.gov.uk/hadobs/) | Met Office Hadley Centre observations datasets |
 | Climate | [HAPPI](https://www.happimip.org/happi_data) | Half a degree Additional warming, Prognosis and Projected Impacts |
 | Climate | [PANGAEA](https://www.pangaea.de) | |
