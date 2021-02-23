@@ -48,7 +48,7 @@ Depending on what you may be familiar with, there are different platforms on whi
 * [Example 1](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/notebooks/example_1_ukcp_with_iris.ipynb): Reading, analysing and plotting UK Climate Projections data using Python package [Iris](https://scitools-iris.readthedocs.io/en/stable).
 * [Example 2](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/notebooks/example_2_ukcp_with_xarray.ipynb): Reading, analysing and plotting UK Climate Projections data using Python package [xarray](http://xarray.pydata.org/en/stable).
 * [Example 3](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/notebooks/example_3_downloading_uk_climate_projections_data.ipynb): Different ways to download UK Climate Projections datasets.
-* Example 4: A demonstration of the Python package [xclim](https://xclim.readthedocs.io/en/stable) which provides over indices related to mean, minimum and maximum daily temperature, daily precipitation etc..
+* [Example 4](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/notebooks/example_4_xclim_demonstration_with_xarray.ipynb): A demonstration of the Python package [xclim](https://xclim.readthedocs.io/en/stable) which calculates indices related to mean, minimum and maximum daily temperature, daily precipitation etc..
 
 ### R Examples
 TBC
