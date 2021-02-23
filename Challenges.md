@@ -7,4 +7,19 @@ Please find details below regarding the challenges, once you have read and diges
 * ## Sustainable Development theme – Challenge 1: [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/fcdosdKL.pptx), video
 * ## Sustainable Development theme – Challenge 2: Presentation slides, video
 
+Marine and coastal
+1. Bridging the gap between our experiences and the science
+
+2. Protecting our coastal communicates
+
+Nature-based solutions
+1. Options for Nature Based Solutions in the Urban environment
+
+2. What is the best use for our land?
+
+
+Sustainable development
+1. Taking a systems approach to Putting Climate in Context
+
+2. Support the most vulnerable communities
 
