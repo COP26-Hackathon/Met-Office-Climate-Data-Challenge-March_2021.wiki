@@ -1,5 +1,5 @@
 
-Please find details below regarding the challenges, once you have read and digested please complete the [googlesheet](https://docs.google.com/spreadsheets/d/1GeM3svVgnsfS-h4rmJs0RNxIPHD8zF5ze0bkisk6Eq0/edit#gid=0) document with your ideas and come to the pre-event (2nd March; 13.00-16.00) prepared to present your ideas to the masses....
+Please find details below (note: more to follow so keep checking back) regarding the challenges, once you have read and digested please complete the [googlesheet](https://docs.google.com/spreadsheets/d/1GeM3svVgnsfS-h4rmJs0RNxIPHD8zF5ze0bkisk6Eq0/edit#gid=0) document with your ideas and come to the pre-event (2nd March; 13.00-16.00) prepared to present your idea to the masses....
 
 # Marine and coastal
 * ## Challenge 1: Bridging the gap between our experiences and the science: Presentation slides, video
