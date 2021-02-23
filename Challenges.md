@@ -10,7 +10,7 @@ Please find details below regarding the challenges, once you have read and diges
 Marine and coastal
 1. Bridging the gap between our experiences and the science
 
-2. Protecting our coastal communicates
+2. Protecting our coastal communities
 
 Nature-based solutions
 1. Options for Nature Based Solutions in the Urban environment
