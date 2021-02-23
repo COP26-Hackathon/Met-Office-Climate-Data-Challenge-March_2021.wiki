@@ -4,7 +4,7 @@ Please find details below regarding the challenges, once you have read and diges
 # Marine and Coastal theme – Challenge 2: PowerPoint, video 
 # Nature Based Solution theme – Challenge 1: PowerPoint, video 
 # Nature Based Solution theme – Challenge 2: PowerPoint, video 
-# Sustainable Development theme – Challenge 1: [Powerpoint](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/Wiki/assets/ukgbcurbansdCM.pptx), video
+# Sustainable Development theme – Challenge 1: [Powerpoint](Wiki/assets/ukgbcurbansdCM.pptx), video
 # Sustainable Development theme – Challenge 2: PowerPoint, video
 
 
