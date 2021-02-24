@@ -1,6 +1,17 @@
-# **This site is under construction - please keep checking back as we include more detail**
+# Met Office Climate Data Challenge
 
-# Met Office Climate Data Challenge - 16 & 17 March 2021; 09.00-17.00 with pre-event on 2nd March 2020; 13.00-16.00
+**This site is under construction - please keep checking back as we include more detail**
+
+# Event details
+
+| Event | Purpose | Date | Time |
+| -- | -- | -- | -- |
+| Pre-Hackathon event | <ul><li>To hear from experts and those passionate about their ideas to help you decide on a challenge to pursue</li><li>To form teams and to answer data/infrastructure/expert queries in preparation for main event.</li></ul> | 2 March 2020 | 13.00-16.00 |
+| Met Office Climate Data Challenge | Main hackathon event | 16-17 March 2021 | 09.00-17.00 |
+
+# Preparatory Tasks for Participants
+
+Please read and watch videos about the [challenges](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/wiki/Challenges) and add you ideas to the [Google Sheets document](https://docs.google.com/spreadsheets/d/1GeM3svVgnsfS-h4rmJs0RNxIPHD8zF5ze0bkisk6Eq0/edit#gid=0) in preparation for the pre-event (2nd March; 13.00-16.00).
 
 # Themes
 
@@ -16,14 +27,6 @@
 1)	The climate data challenge could potentially produce some new tools or approaches that could contribute to future communication of climate data, quantification of risk or building of resilience. Whilst the time span of the challenge means these would be early stage ideas it may be possible to explore some of the most promising and relevant ideas further at a later date.  
  
 2)	A potential opportunity to showcase some of the best outputs at COP26, for instance through an event in the UK Pavilion.
-
-# Pre-Event – what to expect on 2nd March; 13.00-16.00
-
-1)	The purpose of the pre-event 
-a.	to hear from experts and those passionate about their ideas to help you decide on a challenge to pursue; and
-b.	to help you form teams and to discuss any data/infrastructure/expert queries so work can begin in earnest on 16 & 17 March.
-2)	Agenda/structure
-a.	Pre-event running 13.00-16.00 kicking off with introductions, then an opportunity to find out more about individual ideas and form teams. 
 
 # Equality, Diversity & Inclusion
 
