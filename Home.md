@@ -4,7 +4,7 @@
 
 # Themes
 
-1)	Marine & coastal in partnership with Plymouth Marine Laboratory, National Oceanography Centre, Medin and Ordnance Survey
+1)	Marine & coastal in partnership with Plymouth Marine Laboratory, National Oceanography Centre, Medin, Ordnance Survey and UK Hydrographic Office
 
 2)	Nature-based solutions in partnership with Hutton Institute/Biomathematics & Statistics Scotland (BIoSS) and UK Green Building Council
 
