@@ -79,6 +79,7 @@ The following tables include datasets that may be useful for the Hackathon chall
 | Geospatial | [Natural Earth Data](http://www.naturalearthdata.com) | |
 | Geospatial| [OpenStreetMap](http://wiki.openstreetmap.org/wiki/Downloading_data) | |
 | Geospatial| [SRTM](https://dwtkns.com/srtm30m/) | Global Digital Elevation Data from NASA's Shuttle Radar Topography Mission|
+| Geospatial| [REMA](https://www.pgc.umn.edu/data/rema/) | Digital Surface Model of Antarctica at 8-meter spatial resolution|
 | Government | [United Nations](http://data.un.org/) | |
 | Government | [World Bank](http://data.worldbank.org/developers/climate-data-api) | | 
 | Marine | [ICES](https://ecosystemdata.ices.dk/) | Oceanographic and ecosystem datasets |
