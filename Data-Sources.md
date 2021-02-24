@@ -84,6 +84,7 @@ The following tables include datasets that may be useful for the Hackathon chall
 | Marine | [ICES](https://ecosystemdata.ices.dk/) | Oceanographic and ecosystem datasets |
 | Marine | [World Ocean Database](https://www.ncei.noaa.gov/products/world-ocean-database) | Subsurface ocean profile data by National Centers for Environmental Information |
 | Marine | [Cliwoc](https://webs.ucm.es/info/cliwoc/index.htm) | Climatological database for the world's oceans |
+| Marine | [GEBCO](https://www.gebco.net/) | Global bathymetric data available as NetCDF , GeoTIFF or ESRI ASCII raster|
 | Marine | [Allen Coral Atlas](https://allencoralatlas.org/) | Global map of coral extents, with benthic zone classification |
 
 
