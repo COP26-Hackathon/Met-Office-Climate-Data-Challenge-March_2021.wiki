@@ -4,13 +4,19 @@ Hackathons have become a popular way over the past decade for groups of people f
 
 https://en.wikipedia.org/wiki/Hackathon 
 
-The Met Office first involvement in hackathon (at least something called a hackathon), was the [NASA Space App challenge](https://www.spaceappschallenge.org/).
+The Met Office first involvement in hackathon (at least something called a hackathon), was the inaugural [NASA Space App challenge](https://www.spaceappschallenge.org/) in 2012. This brought together people at different sites around the world to develop solutions to space-related challenges proposed by NASAand partners. The Met Office hosted a site and dozens of  people joined in at Met Office HQ and created some really innovative ideas. The Met Office has continued to support Space Apps with other Exeter organisations. In the time since, hackathons have become a popular way to bring people together for a short period (usually a few days to a week) of high-octane creativity.
 
 Although that might sound like two days of solid coding, that's mainly about where hackathons have evolved from. It's up to the participants to decide how they want to tackle the challenges based on the skillsets and preferences of the team members. The key thing is that its all about team work. You should be be regularly chatting to each other, bouncing ideas, helping one another get past blockers and hurdles, creating solutions togther. DEven when coding, try things like [pair programming](https://en.wikipedia.org/wiki/Pair_programming) so you're always working together. If each person is doing their own thing, your team won't be making the most of the advantages of the hackathon style of working.
 
 ### Typical hackathon outputs
 
-Although hackathons
+Although hackathons often focus on code as output, that is not the only possible output. By the end of the hackathon, a group might aim to produce:
+* A better problem definition, to aid future solutions
+* An exploration of a dataset in the form of a Jupyter notebook or a series of plots
+* An outline of how a solution might be created e.g. a data flow diagram, UX mockups
+* A protype app or website with limited functionality
+
+Of course, if you feel you are in a position to deliver a fully functional solution to a particular challenge in the 2 days, be ambitious! Not everything you had hoped to is not a failure though, so long as some one continue where you left off.
 
 
 ## Basic Hackathon Flow
