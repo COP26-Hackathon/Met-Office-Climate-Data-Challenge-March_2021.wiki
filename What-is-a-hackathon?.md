@@ -16,7 +16,7 @@ Although hackathons often focus on code as output, that is not the only possible
 * An outline of how a solution might be created e.g. a data flow diagram, UX mockups
 * A protype app or website with limited functionality
 
-Of course, if you feel you are in a position to deliver a fully functional solution to a particular challenge in the 2 days, be ambitious! Not everything you had hoped to is not a failure though, so long as some one continue where you left off.
+Of course, if you feel you are in a position to deliver a fully functional solution to a particular challenge in the 2 days, be ambitious! Not achieving everything you had hoped to is not a failure though, so long as some one continue where you left off. At the same time, you are more likely to reach a satifying result if you choose a narrower scope to tackle (a particular region, a particular climate question, specific scenario) and develop a solution for that, while thinking how your methodology and the code you develop can be applied more broadly.
 
 
 ## Basic Hackathon Flow
