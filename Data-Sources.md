@@ -104,7 +104,7 @@ The following tables include datasets that may be useful for the Hackathon chall
 | Government | [Office for National Statistics](https://www.ons.gov.uk) | Wide ranging information for the UK by the Office for National Statistics | |
 | Government | [OpenDataNI](https://www.opendatani.gov.uk/) | |
 | Government | [Scottish Environment Protection Agency](https://www.sepa.org.uk/environment/environmental-data) | |
-| Environment | [British Geological Survey](https://www.bgs.ac.uk/geological-data/datasets) | Geological data including [offshore geological maps] (https://www.bgs.ac.uk/technologies/web-map-services-wms/web-map-services-wms-offshore-marine/) | |
+| Environment | [British Geological Survey](https://www.bgs.ac.uk/geological-data/datasets) | Geological data including [offshore geological maps](https://www.bgs.ac.uk/technologies/web-map-services-wms/web-map-services-wms-offshore-marine/) | |
 | Environment | [British Oceanographic Data Centre](http://www.bodc.ac.uk) | Wide ranging oceanographic data | |
 | Environment | [CEH UK Environmental Information Platform](https://eip.ceh.ac.uk/) | |
 | Environment | [Defra Data Services Platform](https://environment.data.gov.uk) | Database of environmental data by Defra and [API](https://environment.data.gov.uk/apiportal)|
