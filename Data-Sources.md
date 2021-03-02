@@ -116,7 +116,7 @@ The following tables include datasets that may be useful for the Hackathon chall
 | Marine | [UK National Tide Gauge Network](https://www.ntslf.org/data/uk-network-real-time) | Real time data |
 | Marine | [Welsh coastal monitoring centre](http://www.welshcoastalmonitoringcentre.cymru/eng) | |
 | Marine | [Marine Data Centre, Ireland](https://www.marine.ie/Home/site-area/data-services/data-services) | Datasets from the Marine Institute |
-| Marine | [National Oceanographic Centre](https:///www.noc.ac.uk) | Astronomical tide data using the Polpred API. Documentation available [here](https://apps.noc-innovations.co.uk/docs/polpred-api/index.html). A key will be made available during the hackathon. |
+| Marine | [National Oceanography Centre](https:///www.noc.ac.uk) | Astronomical tide data using the Polpred API. Documentation available [here](https://apps.noc-innovations.co.uk/docs/polpred-api/index.html). A key will be made available during the hackathon. |
 | Marine| [SeaDataNet](https://www.seadatanet.org/Data-Access) | Data from more than 110 national oceanographic data centres and marine data centres from 35 countries riparian to all European seas |
 | Population | [National Population Database](https://data.gov.uk/dataset/72d8bf63-7cc2-48b6-8d97-a85d482bf29c/national-population-database) | Population datasets |
 
