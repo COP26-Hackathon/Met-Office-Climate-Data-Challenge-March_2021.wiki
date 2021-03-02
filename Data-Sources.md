@@ -105,10 +105,10 @@ The following tables include datasets that may be useful for the Hackathon chall
 | Government | [OpenDataNI](https://www.opendatani.gov.uk/) | |
 | Government | [Scottish Environment Protection Agency](https://www.sepa.org.uk/environment/environmental-data) | |
 | Environment | [British Geological Survey](https://www.bgs.ac.uk/geological-data/datasets) | |
-| Environment | [British Oceanographic Data Centre](http://www.bodc.ac.uk) | |
+| Environment | [British Oceanographic Data Centre](http://www.bodc.ac.uk) | | Wide ranging oceanographic data | |
 | Environment | [CEH UK Environmental Information Platform](https://eip.ceh.ac.uk/) | |
 | Environment | [Defra Data Services Platform](https://environment.data.gov.uk) | Database of environmental data by Defra and [API](https://environment.data.gov.uk/apiportal)|
-| Marine | [MEDIN](https://portal.medin.org.uk/portal/start.php) | Marine data across UK organisations |
+| Marine | [MEDIN](https://portal.medin.org.uk/portal/start.php) | Marine data across UK organisations | |
 | Marine | [Cefas, WaveNet](http://wavenet.cefas.co.uk/Map ) | |
 | Marine | [Cefas Data Hub](http://data.cefas.co.uk/) | Centre for Environment Fisheries and Aquaculture Science data hub |
 | Marine | [Channel Coastal Observatory](https://www.channelcoast.org) | [real-time data](https://www.channelcoast.org/realtimedata), [data catalogue](https://www.channelcoast.org/cco), [resources](https://www.channelcoast.org/ccoresources) |
