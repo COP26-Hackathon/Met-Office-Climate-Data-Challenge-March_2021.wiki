@@ -2,6 +2,10 @@
 
 **This site is under construction - please keep checking back as we include more detail**
 
+Pre event [introduction video](https://drive.google.com/file/d/1OBwAmzFJqfbvyVbrdiN6V0eGojC3WLJk/view?usp=sharing)
+
+Pre event [concluding remarks video](https://drive.google.com/file/d/11j2pkqRt4J4xmXTYOjzR8JZ4bwAo8d6b/view?usp=sharing)
+
 # Event details
 
 | Event | Purpose | Date | Time |
