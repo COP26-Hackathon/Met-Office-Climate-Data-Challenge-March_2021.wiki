@@ -17,5 +17,5 @@ Challenge 2: What is the best use for our land?: [Presentation slides](https://g
 ## Sustainable development
 Challenge 1: Taking a systems approach to Putting Climate in Context: [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/fcdosdKL.pptx), [video](https://drive.google.com/file/d/1BZo_mmF78DWGhb1UE63hz1F-9iod6ABB/view?usp=sharing) .
 
-Challenge 2: Support the most vulnerable communities: [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/Wiki/assets/MetOfficeHackathon_BritishRedCross_Challenge_v3.pptx)
+Challenge 2: Support the most vulnerable communities: [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/MetOfficeHackathon_BritishRedCross_Challenge_v3.pptx)
 
