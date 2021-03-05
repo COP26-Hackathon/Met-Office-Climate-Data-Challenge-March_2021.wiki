@@ -14,9 +14,9 @@
 
 # Data security and licencing
 * Participants may use their own datasets or source publicly available datasets. 
-* You can find below are list of datasets relevant to the Hackathon challenges. All of these are open datasets.
+* You can find below are list of datasets relevant to the Hackathon challenges. Many of these are open datasets.
+* Each attendee is responsible for ensuring that their use of a dataset is in accordance with the applicable licence and the [Principles of Engagement & IPR](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/wiki/Principles-of-engagement-&-IPR).
 * Outputs from the event will be published and available to the public. 
-* To qualify for prizes, Hackathon outputs need to be available to the public.
 
 # Climate data (UK Climate Projections)
 **Using climate data can be daunting at first and so we recommend familiarising yourself with the data formats before embarking on application development. The [UKCP website](https://ukclimateprojections.metoffice.gov.uk/) provides an overview of what is available and the [Guidance on Data Availability, Access and Formats](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance-data-availability-access-and-formats.pdf) should provide you with the information required to handle the datasets.**
