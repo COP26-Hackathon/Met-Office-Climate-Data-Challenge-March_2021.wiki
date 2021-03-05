@@ -49,4 +49,5 @@ See section on IP and please inform us by email to cop26@metoffice.gov.uk of any
 300
 
 **13. What are the data licencing arrangements for data downloaded for the hackathon?**
+
 Information regarding the datasets made available for the purposes of the COP26 Hackathon: Met Office’s Climate Data Challenge can be found [here](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/wiki/Data-Sources).  Each attendee is responsible for ensuring that their use of a dataset is in accordance with the applicable licence and the [Principles of Engagement & IPR](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/wiki/Principles-of-engagement-&-IPR).
