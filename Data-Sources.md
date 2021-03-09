@@ -100,7 +100,7 @@ The following tables include datasets that may be useful for the Hackathon chall
 ## UK and Republic of Ireland datasets
 | Type of Data | Source | Description |
 | :--- | :--- | :--- |
-| Geospatial | [Ordnance Survey](https://osdatahub.os.uk) | Mapping data for the UK and [API](https://developer.ordnancesurvey.co.uk/)|
+| Geospatial | [Ordnance Survey](https://osdatahub.os.uk) | Mapping data for the GB via [Downloads and APIs](https://osdatahub.os.uk). [Examples](https://labs.os.uk/public/os-data-hub-examples/) and [Tutorials](https://labs.os.uk/public/os-data-hub-tutorials/)  |
 | Government | [GOV.UK](https://data.gov.uk) | Database of governmental Database|
 | Government | [Office for National Statistics](https://www.ons.gov.uk) | Wide ranging information for the UK by the Office for National Statistics | |
 | Government | [OpenDataNI](https://www.opendatani.gov.uk/) | |
