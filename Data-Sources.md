@@ -18,6 +18,8 @@
 * Each attendee is responsible for ensuring that their use of a dataset is in accordance with the applicable licence and the [Principles of Engagement & IPR](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/wiki/Principles-of-engagement-&-IPR).
 * Outputs from the event will be published and available to the public. 
 
+For general information on data licencing see [Creative Commons](https://creativecommons.org/licenses) and [Open Government Licence](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3)
+
 # Climate data (UK Climate Projections)
 **Using climate data can be daunting at first and so we recommend familiarising yourself with the data formats before embarking on application development. The [UKCP website](https://ukclimateprojections.metoffice.gov.uk/) provides an overview of what is available and the [Guidance on Data Availability, Access and Formats](https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/ukcp/ukcp18-guidance-data-availability-access-and-formats.pdf) should provide you with the information required to handle the datasets.**
 
@@ -66,6 +68,7 @@ The following tables include datasets that may be useful for the Hackathon chall
 ## Global datasets
 | Type of Data | Source | Description |
 | :--- | :--- | :--- |
+| Biodiversity | [OBIS](https://obis.org) | Source of marine biodiversity data. Users can also view global biodiversity trends and statistics about the data they are viewing |
 | Climate | [Climate Research Unit](https://sites.uea.ac.uk/cru/data) | |
 | Climate | [CLIMDEX](https://www.climdex.org/learn/datasets/) | Climate extremes indices |
 | Climate | [ESGF CMIP6](https://esgf-index1.ceda.ac.uk/projects/cmip6-ceda) | Climate projections data feeding into the latest IPCC 6th Assessment report |
@@ -96,10 +99,13 @@ The following tables include datasets that may be useful for the Hackathon chall
 | Government | [European Environment Agency](https://www.eea.europa.eu/data-and-maps) | |
 | Government | [EUROSTAT](https://ec.europa.eu/eurostat/data/database) | |
 | Marine| [SeaDataNet](https://www.seadatanet.org/Data-Access) | Data from more than 110 national oceanographic data centres and marine data centres from 35 countries riparian to all European seas | |
+| Marine | [EMODnet](https://www.emodnet.eu/en) | Data portals for Bathymetry, geology, seabed habitats, biology, chemical and physical parameters and human activity. It also has a mapper tool to allow users to search, view and download map layers |
 
 ## UK and Republic of Ireland datasets
 | Type of Data | Source | Description |
 | :--- | :--- | :--- |
+| Biodiversity | [GBIF](https://www.gbif.org) | This has both marine and terrestrial data. Users can search for biodiversity data using a range of filters so you can be as generic or specific as you like, and view it on a map viewer. This might be useful for teams focusing on the rewilding projects. |
+| Biodiversity | [NBN Atlas](https://nbnatlas.org) | Marine and terrestrial biodiversity data |
 | Geospatial | [Ordnance Survey](https://osdatahub.os.uk) | Mapping data for the GB via [Downloads and APIs](https://osdatahub.os.uk). [Examples](https://labs.os.uk/public/os-data-hub-examples/) and [Tutorials](https://labs.os.uk/public/os-data-hub-tutorials/)  |
 | Government | [GOV.UK](https://data.gov.uk) | Database of governmental Database|
 | Government | [Office for National Statistics](https://www.ons.gov.uk) | Wide ranging information for the UK by the Office for National Statistics | |
