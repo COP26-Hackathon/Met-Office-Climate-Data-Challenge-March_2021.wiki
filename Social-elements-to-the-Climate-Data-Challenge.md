@@ -10,6 +10,6 @@ We know traditionally Hackathon’s are all about pizza - we plan to send everyo
 * 13.00-13.30 - Mindfulness with Simon Crane
 * 14.00-14.30 - [Kahoot Quiz](https://kahoot.com/) by Ailsa Barrow - find out how much you know about Climate Change
 
-Plus check out our video (TO BE ADDED) in your own time, made by Alice Gill Met Office, taking us through some stretches you can do at your desk.
+
 
 
