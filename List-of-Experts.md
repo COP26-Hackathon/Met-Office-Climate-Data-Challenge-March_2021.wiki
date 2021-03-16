@@ -23,6 +23,7 @@
 | Jonathan Tinker | Met Office| UKCP18 data |
 | Kate Brown| Met Office| Expertise in the programming language R, statistics and I am familiar with climate data. I also worked on UKCP09 and am familiar with UKCP18|
 | Mark Burgoyne | Met Office| Support point for the attendees providing advice on software and tools that could aid in working with Met Office data |
+| Mike Sanderson | Met Office | Climate Data and it’s applications |
 | Stephen Haddad| Met Office| Machine learning, Data science, visualisation, python libraries, cloud platforms |
 | Tom Howard| Met Office| UKCP18 data |
 | Cecile Smith| NatureScot - Scottish Government's nature agency | Land Use Advisers with a specialism in agriculture|
