@@ -17,9 +17,12 @@ Pre event [concluding remarks video](https://drive.google.com/file/d/11j2pkqRt4J
 # Main event details
 
 ## Tuesday 16 March 2021 – Day 1
+
+**Main Hall Teams link: [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZWI2ODZjNDAtODA1ZC00Mzc1LWE3MWYtZjViM2Y4MTRlM2Yw%40thread.v2/0?context=%7b%22Tid%22%3a%2217f18161-20d7-4746-87fd-50fe3e3b6619%22%2c%22Oid%22%3a%22b205f8e5-65ba-46d2-92c9-2ef3b49ae522%22%7d)**
+
 | Time | Activity | Notes |
 | -- | -- | -- |
-| 09.00-09.20 | **Main Hall Teams link: [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZWI2ODZjNDAtODA1ZC00Mzc1LWE3MWYtZjViM2Y4MTRlM2Yw%40thread.v2/0?context=%7b%22Tid%22%3a%2217f18161-20d7-4746-87fd-50fe3e3b6619%22%2c%22Oid%22%3a%22b205f8e5-65ba-46d2-92c9-2ef3b49ae522%22%7d)** Introductions to everyone (15mins) in the main hall | |
+| 09.00-09.20 | Introductions to everyone (15mins) in the main hall | |
 | 09.20 onwards… | People that don’t have a team or teams missing expertise - stay in main hall to find a team/make new teams  | **Work starts…the Hack is on…** Pre-formed teams begin work via independently arranged discussions and platforms…  |
 | 10.00-12.00  | Optional: Ask the Experts in the main hall  | Work continues in teams |                                                                                                                                                                                                                                             | 12.00-13.00  | Optional: Informal networking in main hall  | Work continues in teams |
 | 13.30-14.00  | Optional: Yoga session in the main hall | Work continues in teams  |                                                                                                                                                                                                                            | 14.00-16.00  | Optional: Ask the Experts in the main hall  |  Work continues in teams |
@@ -30,7 +33,7 @@ Pre event [concluding remarks video](https://drive.google.com/file/d/11j2pkqRt4J
 
 | Time | Activity | Notes |
 | -- | -- | -- |
-| 09.00-09.15 | **Main Hall Teams link: Click here to join the meeting (TBD)** Check back in at start of day two – (5mins) | |
+| 09.00-09.15 | Check back in at start of day two – (5mins) | |
 | 09.15 onwards | | Work continues in teams straight after ice breaker and videos are done |
 | 10.00-12.00  | Optional: Ask the Experts  | Work continues in teams straight after ice breaker and videos are done |
 | 13.00-13.30  | Optional: Mindfulness in the main hall  |  Work continues in teams straight after ice breaker and videos are done |
