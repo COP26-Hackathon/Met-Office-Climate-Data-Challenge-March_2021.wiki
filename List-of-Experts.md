@@ -35,7 +35,7 @@
 | David Holland | OS| |
 | Freja Hunt| OS| Climate science, oceanography, meteorology, geospatial data analysis, machine learning, python |
 | Jason Hopkins | OS| Earth observations|
-| Michael Gordon| OS| APIs, standards, geospatial data (Michael can’t make the pre-Meet)|
+| Michael Gordon| OS| APIs, standards, geospatial data |
 | Andy Rees | PML | Marine and passing knowledge of carbon chemistry, although can generally give the bigger picture. |
 | Helen Findlay | PML | Marine - carbon chemistry |
 | Tim Smyth | PML | Marine and passing knowledge of carbon chemistry, although can generally give the bigger picture.  I would also classify myself as a programmer / data scientist if push comes to shove!|
