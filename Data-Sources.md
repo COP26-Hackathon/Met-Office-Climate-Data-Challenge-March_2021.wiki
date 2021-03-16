@@ -61,7 +61,7 @@ You can find information on the datasets provided by the Plymouth Marine Laborat
 Further details provided at the above links.
 
 # Biodiversity data resources from DASSH
-You can find information covering sources of biodiversity data here, a brief guide on usage and another elaborating on the available datasets available through DASSH (the archive for marine species and habitats data) specifically. These documents are designed to be at an introductory level.
+You can find information covering [sources of biodiversity data](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/Wiki/assets/DASSH-Where%20can%20I%20find%20publicly%20available%20biodiversity%20data.pdf), a [brief guide on usage](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/Wiki/assets/DASSH-How%20do%20I%20use%20publicly%20available%20biodiversity%20data.pdf) and another elaborating on the [available datasets available through DASSH](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/Wiki/assets/DASSH-More%20information%20about%20DASSH%20data.pdf) (the archive for marine species and habitats data) specifically. These documents are designed to be at an introductory level.
 
 # Sharing your data
 If you would like to share your data in the hackathon, provide us with the details (location, description, access information) and we'll add them to this page.
