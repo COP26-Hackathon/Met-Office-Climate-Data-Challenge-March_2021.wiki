@@ -33,7 +33,7 @@
 | Jenny Brown | NOC | UK coastal data sets|
 | Kevin Horsburgh | NOC | Sea level extremes and climate hazard |
 | David Holland | OS| |
-| Freja Hunt| OS| Climate science, oceanography, meteorology, geospatial data analysis, machine learning, python \[Freja is primarily interested in participating by may be able to provide ad-hoc support/advice during the pre-Meet |
+| Freja Hunt| OS| Climate science, oceanography, meteorology, geospatial data analysis, machine learning, python |
 | Jason Hopkins | OS| Earth observations|
 | Michael Gordon| OS| APIs, standards, geospatial data (Michael can’t make the pre-Meet)|
 | Andy Rees | PML | Marine and passing knowledge of carbon chemistry, although can generally give the bigger picture. |
