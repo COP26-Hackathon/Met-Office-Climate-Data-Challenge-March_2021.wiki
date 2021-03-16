@@ -43,7 +43,7 @@
 | Jessica Ferguson| Red Cross | Head of Central Innovation, British Red Cross|
 | Paul Knight | Red Cross | GIS and Information Management Technical Adviser, British Red Cross|
 | Christopher Moss| UKGBC | |
-| Matt Bennett| UKHHO | Bathymetric data/Hydrographic surveying & data/gridding/point cloud data|
+| Matt Bennett| UKHO | Bathymetric data/Hydrographic surveying & data/gridding/point cloud data|
 | Andrew Talbot | UKHO| Bathymetric data/Hydrographic surveying & data/gridding/point cloud data|
 | Andy Fieldhouse | UKHO| Python, C#, algorithms, mathematics, data visualisation |
 | Austin Capsey | UKHO| Coastal environments & coastlines, Satellite imagery, LiDAR and aerial survey data, Geodetics ("positioning information"), Satellite image acquisition and processing, 3D topographic datasets (i.e. DEMs, DTMs). |
