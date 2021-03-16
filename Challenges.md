@@ -11,7 +11,7 @@ Challenge 2: Protecting our coastal communities: [Presentation slides](https://g
 
 Challenge 1: Options for Nature Based Solutions in the Urban environment: [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/ukgbcurbansdCM.pptx).
 
-Challenge 2: What is the best use for our land?: [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/blob/main/Wiki/assets/Hackathon_huttonnbslandMR.pptx).
+Challenge 2: What is the best use for our land?: [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/NatureBasedSolutionsData_JamesHuttonInstitute-FurtherReading.7z).
 
 
 ## Sustainable development
