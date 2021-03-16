@@ -5,6 +5,7 @@
   * [UK climate projections](#uk-climate-projections)
   * [Access to UKCP datasets (including HadUK-GRID)](#access-to-ukcp-datasets--including-haduk-grid-)
 - [Ocean CO2 concentration and acidification](#ocean-co2-concentration-and-acidification)
+- [Biodiversity data resources from DASSH](#biodiversity-data-resources-from-DASSH)
 - [Sharing your data](#sharing-your-data)
 - [Other data sources](#other-data-sources)
   * [Global datasets](#global-datasets)
@@ -58,6 +59,9 @@ You can find information on the datasets provided by the Plymouth Marine Laborat
 * [UK Shelf](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/tree/main/Wiki/assets/PML/UK%20Shelf) Surface sea-water (sw) pH and fCO2 from multiple research cruise expeditions in the Celtic Sea in 2015
 * [WCO](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/tree/main/Wiki/assets/PML/WCO) Surface pH and pCO2 from the Western Channel Observatory
 Further details provided at the above links.
+
+# Biodiversity data resources from DASSH
+You can find information covering sources of biodiversity data here, a brief guide on usage and another elaborating on the available datasets available through DASSH (the archive for marine species and habitats data) specifically. These documents are designed to be at an introductory level.
 
 # Sharing your data
 If you would like to share your data in the hackathon, provide us with the details (location, description, access information) and we'll add them to this page.
