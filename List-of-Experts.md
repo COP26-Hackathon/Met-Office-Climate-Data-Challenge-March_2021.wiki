@@ -11,11 +11,11 @@
 | Kirsty Lewis| FCDO| Climate resilient development - We will be able to give an insight into the informational needs of development activity to support adaptation and resilience action.|
 | Magdalena Banasiak| FCDO| Climate resilient development - We will be able to give an insight into the informational needs of development activity to support adaptation and resilience action.|
 | Sobiah Becker | FCDO/DFID | Climate resilient development - Sobiah is based in Pakistan, so we will also get at least one global south perspective. |
-| Dr Alessandro Gimona| Hutton Institute | Landscape spatial ecologist |
-| Dr Jagadeesh Yuleripati | Hutton Institute | Soil carbon and GHG modeller|
-| Dr Mike Rivington | Hutton Institute | Land use systems modeller |
-| Dr Rob Brooker| Hutton Institute | Ecologist, Head of the Ecological Sciences Department - not yet 100% committed yet|
-| Prof Alison Hester| Hutton Institute | Ecologist and lead for the Glensaugh Climate-positive Farm initiative [https://glensaugh.hutton.ac.uk/ )](https://glensaugh.hutton.ac.uk/) |
+| Alessandro Gimona| Hutton Institute | Landscape spatial ecologist |
+| Jagadeesh Yuleripati | Hutton Institute | Soil carbon and GHG modeller|
+| Mike Rivington | Hutton Institute | Land use systems modeller |
+| Rob Brooker| Hutton Institute | Ecologist, Head of the Ecological Sciences Department - not yet 100% committed yet|
+| Alison Hester| Hutton Institute | Ecologist and lead for the Glensaugh Climate-positive Farm initiative [https://glensaugh.hutton.ac.uk/ )](https://glensaugh.hutton.ac.uk/) |
 | Nick Schurch| Hutton/BIOSS | data visualization, modelling, statistics, data handling and coding.  Particular expertise in time series and data exploration|
 | Fai Fung| Met Office| Application of climate projections including the UK Climate Projections.|
 | Freya Garry | Met Office| Climate expert; only available before 1pm on 16th and 17th|
