@@ -13,6 +13,32 @@ Pre event [concluding remarks video](https://drive.google.com/file/d/11j2pkqRt4J
 | Pre-Hackathon event | <ul><li>To hear from experts and those passionate about their ideas to help you decide on a challenge to pursue</li><li>To form teams and to answer data/infrastructure/expert queries in preparation for main event.</li></ul> | 2 March 2020 | 13.00-16.00 |
 | Met Office Climate Data Challenge | Main hackathon event | 16-17 March 2021 | 09.00-17.00 |
 
+
+# Main event details
+
+## Tuesday 16 March 2021 – Day 1
+| Time | Activity | Notes |
+| -- | -- | -- |
+| 09.00-09.20 | **Main Hall Teams link: [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZWI2ODZjNDAtODA1ZC00Mzc1LWE3MWYtZjViM2Y4MTRlM2Yw%40thread.v2/0?context=%7b%22Tid%22%3a%2217f18161-20d7-4746-87fd-50fe3e3b6619%22%2c%22Oid%22%3a%22b205f8e5-65ba-46d2-92c9-2ef3b49ae522%22%7d)** Introductions to everyone (15mins) in the main hall | |
+| 09.20 onwards… | People that don’t have a team or teams missing expertise - stay in main hall to find a team/make new teams  | **Work starts…the Hack is on…** Pre-formed teams begin work via independently arranged discussions and platforms…  |
+| 10.00-12.00  | Optional: Ask the Experts in the main hall  | Work continues in teams |                                                                                                                                                                                                                                             | 12.00-13.00  | Optional: Informal networking in main hall  | Work continues in teams |
+| 13.30-14.00  | Optional: Yoga session in the main hall | Work continues in teams  |                                                                                                                                                                                                                            | 14.00-16.00  | Optional: Ask the Experts in the main hall  |  Work continues in teams |
+| 18.00-19.00  | Optional: Chill out zone, pizza, music and chat bar in the main hall  | Work continues or concludes for the day as you agree in your teams.  | 
+
+
+## Wednesday 17 March 2021 – Day 2 
+
+| Time | Activity | Notes |
+| -- | -- | -- |
+| 09.00-09.15 | **Main Hall Teams link: Click here to join the meeting (TBD)** Check back in at start of day two – (5mins) | |
+| 09.15 onwards | | Work continues in teams straight after ice breaker and videos are done |
+| 10.00-12.00  | Optional: Ask the Experts  | Work continues in teams straight after ice breaker and videos are done |
+| 13.00-13.30  | Optional: Mindfulness in the main hall  |  Work continues in teams straight after ice breaker and videos are done |
+| 14.00-14.30  | Optional Kahoot quiz the main hall |  Work continues in teams straight after ice breaker and videos are done |
+| 16.00-18.00  | Final Presentation from each team in the main hall (5mins per team) | |
+| | Follow the links (TBD) for Marine & Coastal, Nature Based Solutions, Sustainable Development |
+
+
 # Preparatory Tasks for Participants
 
 Please read and watch videos about the [challenges](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/wiki/Challenges) and add you ideas to the [Google Sheets document](https://docs.google.com/spreadsheets/d/1GeM3svVgnsfS-h4rmJs0RNxIPHD8zF5ze0bkisk6Eq0/edit#gid=0) in preparation for the pre-event (2nd March; 13.00-16.00).
