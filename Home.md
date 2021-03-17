@@ -30,7 +30,7 @@ Pre event [concluding remarks video](https://drive.google.com/file/d/11j2pkqRt4J
 
 
 ## Wednesday 17 March 2021 – Day 2 
-
+**Main Hall Teams link: [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZWI2ODZjNDAtODA1ZC00Mzc1LWE3MWYtZjViM2Y4MTRlM2Yw%40thread.v2/0?context=%7b%22Tid%22%3a%2217f18161-20d7-4746-87fd-50fe3e3b6619%22%2c%22Oid%22%3a%22b205f8e5-65ba-46d2-92c9-2ef3b49ae522%22%7d)**
 | Time | Activity | Notes |
 | -- | -- | -- |
 | 09.00-09.15 | Check back in at start of day two – (5mins) | |
@@ -39,7 +39,7 @@ Pre event [concluding remarks video](https://drive.google.com/file/d/11j2pkqRt4J
 | 13.00-13.30  | Optional: Mindfulness in the main hall  |  Work continues in teams straight after ice breaker and videos are done |
 | 14.00-14.30  | Optional Kahoot quiz the main hall |  Work continues in teams straight after ice breaker and videos are done |
 | 16.00-18.00  | Final Presentation from each team in the main hall (5mins per team) | |
-| | Follow the links (TBD) for Marine & Coastal, Nature Based Solutions, Sustainable Development |
+| | Follow the links for [Marine & Coastal](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NjcxZDNkNWQtOTI0NS00NzE3LWI1N2EtYTkwYmIwZTMzZDZh%40thread.v2/0?context=%7b%22Tid%22%3a%2217f18161-20d7-4746-87fd-50fe3e3b6619%22%2c%22Oid%22%3a%22b205f8e5-65ba-46d2-92c9-2ef3b49ae522%22%7d), [Nature-Based Solutions](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YjAyMjhkYmMtODM0Yy00ZmZlLWI0YjUtYjVjMjdkZmNhYjUz%40thread.v2/0?context=%7b%22Tid%22%3a%2217f18161-20d7-4746-87fd-50fe3e3b6619%22%2c%22Oid%22%3a%22b205f8e5-65ba-46d2-92c9-2ef3b49ae522%22%7d), [Sustainable Development](https://teams.microsoft.com/l/meetup-join/19%3ameeting_M2UzZGY3N2MtODVkYS00ZWQzLWIwZDMtYTY3YTgyOTAxN2Jl%40thread.v2/0?context=%7b%22Tid%22%3a%2217f18161-20d7-4746-87fd-50fe3e3b6619%22%2c%22Oid%22%3a%22b205f8e5-65ba-46d2-92c9-2ef3b49ae522%22%7d) |
 
 
 # Preparatory Tasks for Participants
