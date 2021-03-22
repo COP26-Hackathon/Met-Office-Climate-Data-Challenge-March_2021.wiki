@@ -1,10 +1,10 @@
 # Met Office Climate Data Challenge
 
-**This site is under construction - please keep checking back as we include more detail**
-
-Pre event [introduction video](https://drive.google.com/file/d/1OBwAmzFJqfbvyVbrdiN6V0eGojC3WLJk/view?usp=sharing)
-
-Pre event [concluding remarks video](https://drive.google.com/file/d/11j2pkqRt4J4xmXTYOjzR8JZ4bwAo8d6b/view?usp=sharing)
+# Closing session videos
+You can find links to the closing sessions for each of the themes below:
+* [Marine & Coastal](https://drive.google.com/file/d/1RDlsKkllFlXvvfKZw_nkTMKfM9mj1FOa/view?usp=sharing)
+* [Nature-based solutions](https://drive.google.com/file/d/12fQ1CLUC488wlldNqqXuRMgKT2VP9jV1/view?usp=sharing)
+* [Sustainable development](https://drive.google.com/file/d/1hh_ooKFLzxnInWqmuJ6NbeEmUnCliP31/view?usp=sharing)
 
 # Event details
 
@@ -18,8 +18,6 @@ Pre event [concluding remarks video](https://drive.google.com/file/d/11j2pkqRt4J
 
 ## Tuesday 16 March 2021 – Day 1
 
-**Main Hall Teams link: [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZWI2ODZjNDAtODA1ZC00Mzc1LWE3MWYtZjViM2Y4MTRlM2Yw%40thread.v2/0?context=%7b%22Tid%22%3a%2217f18161-20d7-4746-87fd-50fe3e3b6619%22%2c%22Oid%22%3a%22b205f8e5-65ba-46d2-92c9-2ef3b49ae522%22%7d)**
-
 | Time | Activity | Notes |
 | -- | -- | -- |
 | 09.00-09.20 | Introductions to everyone (15mins) in the main hall | |
@@ -30,7 +28,7 @@ Pre event [concluding remarks video](https://drive.google.com/file/d/11j2pkqRt4J
 
 
 ## Wednesday 17 March 2021 – Day 2 
-**Main Hall Teams link: [Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZWI2ODZjNDAtODA1ZC00Mzc1LWE3MWYtZjViM2Y4MTRlM2Yw%40thread.v2/0?context=%7b%22Tid%22%3a%2217f18161-20d7-4746-87fd-50fe3e3b6619%22%2c%22Oid%22%3a%22b205f8e5-65ba-46d2-92c9-2ef3b49ae522%22%7d)**
+
 | Time | Activity | Notes |
 | -- | -- | -- |
 | 09.00-09.15 | Check back in at start of day two – (5mins) | |
@@ -40,6 +38,13 @@ Pre event [concluding remarks video](https://drive.google.com/file/d/11j2pkqRt4J
 | 14.00-14.30  | Optional Kahoot quiz the main hall |  Work continues in teams straight after ice breaker and videos are done |
 | 16.00-18.00  | Final Presentation from each team in the main hall (5mins per team) | |
 | | [Join the Main Hall](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZWI2ODZjNDAtODA1ZC00Mzc1LWE3MWYtZjViM2Y4MTRlM2Yw%40thread.v2/0?context=%7b%22Tid%22%3a%2217f18161-20d7-4746-87fd-50fe3e3b6619%22%2c%22Oid%22%3a%22b205f8e5-65ba-46d2-92c9-2ef3b49ae522%22%7d) and then join breakout rooms covering each of the three themes: Marine & Coastal, Nature-Based Solutions and Sustainable Development (links TBD) | |
+
+
+# Pre-event Details
+
+Pre event [introduction video](https://drive.google.com/file/d/1OBwAmzFJqfbvyVbrdiN6V0eGojC3WLJk/view?usp=sharing)
+
+Pre event [concluding remarks video](https://drive.google.com/file/d/11j2pkqRt4J4xmXTYOjzR8JZ4bwAo8d6b/view?usp=sharing)
 
 
 # Preparatory Tasks for Participants
