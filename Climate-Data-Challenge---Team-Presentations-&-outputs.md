@@ -22,21 +22,21 @@ UncertainSea - [Presentation slides](https://github.com/COP26-Hackathon/Met-Offi
 
 Hot Stuff - presentation; [interactive interface developed by team](https://public.tableau.com/profile/andres.alegria#!/vizhome/MET_v3/Story?publish=yes)
 
-County Climate Impact - presentation - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/county_climate_impacts_pres.pptx); [Github repository;](https://github.com/mo-simoneaton/county-climate-impacts); [links to further outputs](https://mo-simoneaton.github.io/county-climate-impacts/)
+County Climate Impact - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/county_climate_impacts_pres.pptx); [Github repository;](https://github.com/mo-simoneaton/county-climate-impacts); [links to further outputs](https://mo-simoneaton.github.io/county-climate-impacts/)
 
-Drought Fighters
+Drought Fighters - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/DroughtFighters.pptx)
 
-You can't always plant what you want
+You can't always plant what you want - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/YouCantAlwaysGrowWhatYouWant.pptx)
 
-30x30
+30x30 - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/30x30.pptx)
 
-Shifting Sands
+Shifting Sands - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/ShiftingStrands.pdf)
 
 Monitoring land based carbon sinks - see Nature Based Solution video of final presentations
 
-Haboob
+Haboob - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/Haboob.pdf)
 
-Green DataDen - presentation; [github repository](https://github.com/zceeaba/climate-change-hack)
+Green DataDen - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/GreenDataDen.pdf); [github repository](https://github.com/zceeaba/climate-change-hack)
 
-Global Weather Pattern
+Global Weather Pattern - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/GlobalWeatherPattern.png)
 
