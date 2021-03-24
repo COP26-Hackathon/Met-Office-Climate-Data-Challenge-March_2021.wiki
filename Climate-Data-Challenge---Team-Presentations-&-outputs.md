@@ -22,7 +22,7 @@ UncertainSea
 
 Hot Stuff - presentation; [interactive interface developed by team](https://public.tableau.com/profile/andres.alegria#!/vizhome/MET_v3/Story?publish=yes)
 
-County Climate Impact
+County Climate Impact - presentation; [Github repository;](https://github.com/mo-simoneaton/county-climate-impacts); [links to further outputs](https://mo-simoneaton.github.io/county-climate-impacts/)
 
 Drought Fighters
 
