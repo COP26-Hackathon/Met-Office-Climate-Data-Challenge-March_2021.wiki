@@ -2,7 +2,7 @@ STORY(Coast)LINE [prototype](https://chiaramensa664850.invisionapp.com/console/s
 
 Green and Blue Wellness - see Nature Based Solution video of final presentations
 
-Environmental Analysis - Defra - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/EnvironmentalAnalysisDefra)
+Environmental Analysis - Defra - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/EnvironmentalAnalysisDefra.html)
 
 NBS Risk & Opportunity Mapping - [presentation](https://drive.google.com/file/d/1YhWjXUkykoQe1ZhPPyK4DSutIjNAM-Gh/view)
 
