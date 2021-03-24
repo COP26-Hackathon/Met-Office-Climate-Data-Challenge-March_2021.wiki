@@ -1,8 +1,8 @@
 STORY(Coast)LINE [prototype](https://chiaramensa664850.invisionapp.com/console/share/GQ2CAESID6/564465228)
 
-Green and Blue Wellness
+Green and Blue Wellness - see Nature Based Solution video of final presentations
 
-environmental Analysis - Defra
+Environmental Analysis - Defra
 
 NBS Risk & Opportunity Mapping
 
