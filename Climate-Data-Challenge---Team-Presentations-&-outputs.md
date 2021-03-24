@@ -20,7 +20,7 @@ Coastal Photos - see Marine & Coastal video of final presentations
 
 UncertainSea - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/UncertainSea.pptx)
 
-Hot Stuff - presentation; [interactive interface developed by team](https://public.tableau.com/profile/andres.alegria#!/vizhome/MET_v3/Story?publish=yes)
+Hot Stuff - see sustainable development video of final presentation; [interactive interface developed by team](https://public.tableau.com/profile/andres.alegria#!/vizhome/MET_v3/Story?publish=yes)
 
 County Climate Impact - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/county_climate_impacts_pres.pptx); [Github repository;](https://github.com/mo-simoneaton/county-climate-impacts); [links to further outputs](https://mo-simoneaton.github.io/county-climate-impacts/)
 
