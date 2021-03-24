@@ -20,7 +20,7 @@ Coastal Photos - see Marine & Coastal video of final presentations
 
 UncertainSea
 
-Hot Stuff
+Hot Stuff - presentation; [interactive interface developed by team](https://public.tableau.com/profile/andres.alegria#!/vizhome/MET_v3/Story?publish=yes)
 
 County Climate Impact
 
