@@ -36,7 +36,7 @@ Monitoring land based carbon sinks - see Nature Based Solution video of final pr
 
 Haboob
 
-Green DataDen
+Green DataDen - presentation; [github repository](https://github.com/zceeaba/climate-change-hack)
 
 Global Weather Pattern
 
