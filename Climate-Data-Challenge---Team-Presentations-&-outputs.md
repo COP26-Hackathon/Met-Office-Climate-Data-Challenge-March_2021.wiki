@@ -14,7 +14,7 @@ PML - [presentation](https://app.seidat.com/presentation/shared/DoGg8rBcha56tc6u
 
 Webcams on the Sea - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/WebcamsOnTheSea.pptx)
 
-Coastal Photos - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/coastalphotos.pdf)
+Coastal Photos - [Presentation slides](https://github.com/COP26-Hackathon/Met-Office-Climate-Data-Challenge-March_2021/raw/main/Wiki/assets/CoastalPhotos.pdf)
 
 04-05-10 - see sustainable development video of final presentation via miro
 
