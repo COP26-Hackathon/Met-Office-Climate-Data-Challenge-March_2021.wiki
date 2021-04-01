@@ -6,6 +6,8 @@ You can find links to the closing sessions for each of the themes below:
 * [Nature-based solutions](https://drive.google.com/file/d/12fQ1CLUC488wlldNqqXuRMgKT2VP9jV1/view?usp=sharing)
 * [Sustainable development](https://drive.google.com/file/d/1hh_ooKFLzxnInWqmuJ6NbeEmUnCliP31/view?usp=sharing)
 
+Mark Harrison's blog post on [LinkedIn](https://www.linkedin.com/pulse/met-office-climate-data-challenge-mark-harrison/) 
+
 # Event details
 
 | Event | Purpose | Date | Time |
