@@ -8,6 +8,8 @@ You can find links to the closing sessions for each of the themes below:
 
 Mark Harrison's blog post on [LinkedIn](https://www.linkedin.com/pulse/met-office-climate-data-challenge-mark-harrison/) 
 
+You can see our Met Office blog [here](https://blog.metoffice.gov.uk/) 
+
 # Event details
 
 | Event | Purpose | Date | Time |
