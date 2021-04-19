@@ -1,4 +1,4 @@
-To continue to develop new approaches, the Met Office has invited the Met Office Academic Partners (MOAP) universities to host their own related events. Each event will define a set of challenges or theme closely linked to the COP campaign areas, upon which the attendees are invited to focus. Staging this as a series is designed to create an ongoing dialogue and story in advance of the Met Office Climate Science Conference on 16 and 17 May 2021 which forms part of our pathway to COP26 in Glasgow on 1-12 November 2021.  
+To continue to develop new approaches, the Met Office has invited the Met Office Academic Partners (MOAP) universities to host their own related events. Each event will define a set of challenges or theme closely linked to the COP campaign areas, upon which the attendees are invited to focus. Staging this as a series is designed to create an ongoing dialogue and story in advance of the Met Office Climate Science Conference on 11 and 12 May 2021 which forms part of our pathway to COP26 in Glasgow on 1-12 November 2021.  
 
 # Leeds University  
 
